@@ -16,5 +16,5 @@ jobs:
      runs-on: ubuntu-latest
      steps:
          - name: manual_workflows
-           run: echo "hello govind"
+           run: echo "${{ inputs.name }}"
            
