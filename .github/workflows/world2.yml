@@ -1,0 +1,13 @@
+name: demo_govind
+
+on: 
+ workflow_dispatch:
+    
+
+jobs:
+    testing:
+     runs-on: ubuntu-latest
+     steps:
+         - name: manual_workflows
+           run: echo "hello govind"
+           
