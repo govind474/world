@@ -13,4 +13,5 @@ jobs:
              run: echo "hello govind , how are you"
            - name: hi
              run: echo "hi govind"
+           - name: echo "hey"
              
